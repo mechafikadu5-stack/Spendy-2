@@ -1,0 +1,64 @@
+SPENDLY - HOW TO INSTALL ON YOUR SAMSUNG GALAXY M16 5G
+========================================================
+
+Why do I need to put it online once?
+Android only lets a web app install to the home screen and work offline when
+it is opened from a secure (https) web address. GitHub Pages gives you one for
+free. Only the APP FILES go online. Your transactions are never uploaded: they
+stay inside Chrome on your phone.
+
+You can do all of this on your phone, in Chrome. It takes about 10 minutes, once.
+
+STEP 1 - Unzip
+  1. Download Spendly.zip to your phone.
+  2. Open "My Files" > Downloads > tap Spendly.zip > Extract.
+     You get a folder "Spendly" with 10 files.
+
+STEP 2 - Create a free GitHub account
+  1. In Chrome, go to github.com and tap "Sign up". Use your email.
+     (Free. No payment needed.)
+
+STEP 3 - Upload the app
+  1. Tap the "+" (top right) > "New repository".
+  2. Repository name: spendly   -   choose "Public"   -   tap "Create repository".
+  3. On the next page tap "uploading an existing file".
+  4. Tap "choose your files", open the extracted Spendly folder, select ALL
+     files (index.html, app.js, core.js, styles.css, sw.js, manifest.json,
+     the 3 icon .png files, and this txt file) and upload.
+  5. Scroll down, tap "Commit changes".
+
+STEP 4 - Turn on the free website
+  1. In your repository tap "Settings" > "Pages" (left menu; on a phone you may
+     need to tap the menu icon first or turn on "Desktop site" in Chrome's menu).
+  2. Under "Branch" choose "main" and "/ (root)" > Save.
+  3. Wait 1-2 minutes and refresh. Your link appears, like:
+        https://YOUR-USERNAME.github.io/spendly/
+
+STEP 5 - Install to your home screen
+  1. Open that link in CHROME.
+  2. Tap the 3 dots (top right) > "Add to Home screen" > "Install".
+  3. Spendly now has its own icon, opens full screen, and works with
+     no internet (aeroplane mode too).
+  (Samsung Internet also works: menu > Add page to > Home screen, but Chrome
+   is recommended because it supports Share > Spendly from Messages.)
+
+DAILY USE - importing CBE SMS
+  Fastest:  In Messages, long-press a CBE message > Share > Spendly.
+  Or:       Long-press > Copy, open Spendly, tap the message icon (top right),
+            tap Paste > Read messages > check > Save.
+  You can copy several messages at once.
+
+Why it can't read SMS automatically:
+  Android only lets full native apps with the "Read SMS" permission read your
+  inbox. Web apps are blocked from it for your privacy. Share/Copy is the
+  safe, honest alternative and takes about 3 seconds per message.
+
+KEEP YOUR DATA SAFE
+  - Do NOT clear Chrome's data / "site data" - that deletes your transactions.
+  - Every week or two: Settings > Save backup file. Send it to yourself on
+    Telegram (Saved Messages) or Google Drive.
+  - New phone? Install Spendly again, then Settings > Restore from backup file.
+
+UPDATING LATER
+  If you receive a newer version, upload the new files to the same GitHub
+  repository (replace the old ones). Your data is not affected.
